@@ -1,0 +1,15 @@
+# Raw source video + local backups (multi-GB) — never commit
+.stash/
+
+# Machine-local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+*~
+
+docs/
+.claude/
+CLAUDE.md
+meta/
+tools/
